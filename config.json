@@ -1,0 +1,5 @@
+{
+"DATABASE_URL": "postgresql://postgres:admin123@localhost:5432/edupath",
+"GEMINI_API_KEY": "AIzaSyDertoSOejqqZl4SwT0JuEnWsn55OQCDQc",
+"DEBUG": true
+}
